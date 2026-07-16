@@ -1,0 +1,68 @@
+videohub/
+│
+├── client/                     # Frontend (HTML/CSS/JS or React)
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   │   ├── css/
+│   │   │   ├── js/
+│   │   │   ├── images/
+│   │   │   ├── icons/
+│   │   │   └── fonts/
+│   │   ├── components/
+│   │   │   ├── Navbar/
+│   │   │   ├── Sidebar/
+│   │   │   ├── VideoCard/
+│   │   │   ├── VideoPlayer/
+│   │   │   ├── Comments/
+│   │   │   ├── Search/
+│   │   │   └── Footer/
+│   │   ├── pages/
+│   │   │   ├── Home/
+│   │   │   ├── Trending/
+│   │   │   ├── Shorts/
+│   │   │   ├── Categories/
+│   │   │   ├── Watch/
+│   │   │   ├── Upload/
+│   │   │   ├── Login/
+│   │   │   ├── Register/
+│   │   │   ├── Profile/
+│   │   │   ├── History/
+│   │   │   ├── WatchLater/
+│   │   │   ├── Dashboard/
+│   │   │   └── Admin/
+│   │   ├── services/
+│   │   ├── hooks/
+│   │   ├── context/
+│   │   ├── utils/
+│   │   └── App.js
+│   └── package.json
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── uploads/
+│   │   ├── videos/
+│   │   └── thumbnails/
+│   ├── socket/
+│   ├── utils/
+│   ├── app.js
+│   └── package.json
+│
+├── database/
+│   ├── seed/
+│   └── migrations/
+│
+├── docs/
+├── .github/
+│   └── workflows/
+├── docker/
+├── tests/
+├── README.md
+├── docker-compose.yml
+├── LICENSE
+└── .env.example
